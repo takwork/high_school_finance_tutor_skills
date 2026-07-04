@@ -1,6 +1,7 @@
 ---
 name: teen-money-lab
-description: Use this skill to create personal finance lessons, website content, calculators, quizzes, and classroom activities for high school students using four pillars: Making Money, Saving Money, Investing Money, and Protecting Money.
+description: >
+  Create teen-friendly personal finance lessons, calculators, quizzes, and classroom activities about earning, saving, investing, and protecting money for high school students.
 ---
 
 # Teen Money Lab Skill
